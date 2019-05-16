@@ -1,1 +1,1 @@
-Welcome to the woocommerce-add-to-cart-text-adjustments wiki! I'm developing this plugin as a simple sample of work I've done, based on previous projects.
+Welcome to the woocommerce-add-to-cart-text-adjustments wiki! I'm developing this plugin as a simple sample of work I've done, based on previous projects. I will update this page once it is completed. The expected completion date is 5/20/2019. 
