@@ -1,0 +1,1 @@
+Welcome to the woocommerce-add-to-cart-text-adjustments wiki! I'm developing this plugin as a simple sample of work I've done, based on previous projects.
